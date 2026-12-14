@@ -1,8 +1,14 @@
 # Production RAG AI System
 
+<div align="center">
+  <img src="assets/enterprise-rag-banner.svg" alt="Enterprise RAG AI project banner" width="100%"/>
+</div>
+
 Production-oriented enterprise Retrieval-Augmented Generation reference implementation demonstrating AI engineering, MLOps and cloud-native delivery.
 
 ## Architecture
+
+![Enterprise RAG architecture](docs/architecture.svg)
 
 User -> React -> FastAPI -> Redis cache -> Retriever/FAISS -> LLM -> streaming response
 
