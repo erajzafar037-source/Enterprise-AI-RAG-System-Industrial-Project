@@ -1,6 +1,6 @@
 # Architecture Diagram
 
-The recruiter-ready PNG architecture diagram is included in the downloadable project bundle. The GitHub connector used for this build can write source files but cannot attach binary PNG assets directly.
+A renderable SVG architecture diagram is committed at [docs/architecture.svg](architecture.svg). The diagram is a visual summary of the current runtime and deployment components; see the implementation and limitations documented in the main README.
 
 ```mermaid
 flowchart LR
